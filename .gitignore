@@ -1,0 +1,41 @@
+# Dependencies and package-manager state
+node_modules/
+
+# Runtime and generated output
+artifacts/
+coverage/
+tmp/
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Real CANVAS projects and customer/CAD assets
+*.can
+!test/fixtures/*.can
+*.cprd
+*.csrc
+*.csrf
+*.cvef
+*.dae
+!test/fixtures/*.dae
+*.dxf
+*.dwg
+*.stl
+
+# Captures, reports, archives, and vendor documentation
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.zip
+*.7z
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

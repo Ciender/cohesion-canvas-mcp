@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<COLLADA xmlns="http://www.collada.org/2005/11/COLLADASchema" version="1.4.1">
+  <asset>
+    <unit meter="1" name="Meter" />
+    <up_axis>Z_UP</up_axis>
+  </asset>
+  <library_geometries>
+    <geometry id="floor-mesh" name="Floor">
+      <mesh />
+    </geometry>
+    <geometry id="walls-mesh" name="Walls">
+      <mesh />
+    </geometry>
+  </library_geometries>
+  <library_visual_scenes>
+    <visual_scene id="Scene">
+      <node id="floor-node" name="Floor">
+        <instance_geometry url="#floor-mesh" />
+      </node>
+      <node id="walls-node" name="Walls">
+        <instance_geometry url="#walls-mesh" />
+      </node>
+    </visual_scene>
+  </library_visual_scenes>
+  <scene>
+    <instance_visual_scene url="#Scene" />
+  </scene>
+</COLLADA>

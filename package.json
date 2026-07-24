@@ -1,0 +1,32 @@
+{
+  "name": "canvas-mcp",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server for controlling Cohesion Audio CANVAS through Electron CDP",
+  "license": "MIT",
+  "keywords": [
+    "model-context-protocol",
+    "mcp",
+    "canvas",
+    "mace",
+    "acoustics"
+  ],
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "check": "node test/syntax-check.mjs",
+    "test": "node test/module-boundaries.mjs && node test/result-contract.mjs && node test/project-open.mjs && node test/canvas-file-adapter.mjs && node test/mace-adapter.mjs && node test/simulation-command.mjs && node test/navigation-selection.mjs && node test/cad-import-plan.mjs && node test/collada-split.mjs && node test/mcp-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@xmldom/xmldom": "0.9.10",
+    "playwright-core": "1.55.0"
+  },
+  "overrides": {
+    "@hono/node-server": "2.0.11"
+  }
+}
