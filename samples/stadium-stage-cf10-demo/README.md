@@ -14,7 +14,9 @@ The checked result improves coverage uniformity and demonstrates honest acceptan
 
 ![Final 2 kHz coverage](figures/02-2khz-coverage.png)
 
-The [full sample report](REPORT.md) includes system layout, four-band coverage, source-mode comparisons, Measurement Line plots, arrival diagnostics, acceptance charts, and CANVAS view evidence.
+The [full sample report](REPORT.md) includes system layout, four-band coverage, source-mode comparisons, Measurement Line plots, arrival diagnostics, acceptance charts, and CANVAS view evidence. The [official export evidence index](official-exports/OFFICIAL_CANVAS_EXPORT_INDEX.md) separates CANVAS-native files, official 3D pane PNGs, native-window captures, and deliberately excluded vendor-derived outputs.
+
+![Official CANVAS high-angle view](official-exports/views/21-3d-system-perspective-medium-minus4dbu-official.png)
 
 ## What is included
 
@@ -25,6 +27,7 @@ The [full sample report](REPORT.md) includes system layout, four-band coverage, 
 - `scripts/run_stadium_diagnostics.mjs`: Measurement Point/Line SPL and geometric direct-arrival diagnostics.
 - `data/`: model declaration, 162 audience points, baseline/final summaries, and diagnostics.
 - `figures/`: eight publication-ready PNG figures.
+- `official-exports/`: reviewed CANVAS-native configuration exports, four official 3D screenshots, seven data-view captures, and a publication-boundary index.
 - `SHA256SUMS.txt`: integrity hashes for every committed sample file except the checksum list itself.
 
 The generated model is used instead of redistributing a third-party stadium asset. It has explicit metric scale, named groups, predictable axes, and no external textures or license dependencies.
@@ -82,6 +85,8 @@ Only the four `Audience_*_Surface` groups participate in MACE simulation/analysi
 The results therefore describe direct-sound coverage. They do not model reflections, reverberation, STI, room modes, isolation, weather gradients, crowd absorption, structural response, or a code-compliant life-safety system.
 
 CANVAS Phase rendered for this project. CANVAS Time Arrival remained blank for both a Measurement Line and a Measurement Point, so the report does not treat the empty view as evidence. `data/measurement-diagnostics.json` instead records geometric direct-arrival values calculated from source/receiver distances and the MACE getter-reported speed of sound.
+
+The public export evidence intentionally omits `Sources CAD (.dxf)` and the brand-formatted Pinning Sheet PDF because those outputs can contain CANVAS-provided CF10 product geometry or vendor presentation material. Users with a licensed CANVAS installation can regenerate both from the included synthetic project.
 
 ## Result interpretation
 

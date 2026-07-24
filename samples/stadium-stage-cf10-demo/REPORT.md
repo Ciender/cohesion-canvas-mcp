@@ -60,6 +60,16 @@
 
 ![CANVAS 官方视图](figures/08-canvas-official-views.png)
 
+#### 最终高角度官方 3D PNG
+
+![最终高角度官方 3D PNG](official-exports/views/21-3d-system-perspective-medium-minus4dbu-official.png)
+
+#### 最终官方顶视 PNG
+
+![最终官方顶视 PNG](official-exports/views/22-3d-system-top-medium-minus4dbu-official.png)
+
+完整的原生导出、数据视图、空白 Time Arrival 限制和公开发布边界见 [CANVAS 官方导出证据索引](official-exports/OFFICIAL_CANVAS_EXPORT_INDEX.md)。官方 `Save Screenshot` 只保存 3D pane 且不附带 dB 图例或仿真参数，因此必须与本报告和带图例图件一起阅读。
+
 ## 验收表
 
 | 判据 | 阈值 | 最终值 | 状态 |
@@ -91,3 +101,4 @@ CANVAS `Time Arrival` 视图在本工程对 Measurement Line 和 Measurement Poi
 - `data/baseline-summary.json`、`data/final-summary.json`：三种 Source Mode、四个频带和四个区域的统计摘要。
 - `data/orientation-search.json`：对称 yaw/pitch 搜索记录。
 - `data/measurement-diagnostics.json`：Measurement Point/Line SPL 与几何直达到达诊断。
+- `official-exports/`：审核后的 CANVAS 原生配置导出、官方 3D PNG 和数据视图证据；不重新分发可能含厂商 CF10 几何的 DXF 或品牌化 Pinning Sheet PDF。

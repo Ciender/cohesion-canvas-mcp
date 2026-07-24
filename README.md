@@ -173,7 +173,7 @@ When a controlled CANVAS instance is available with at least one Cluster loaded,
 
 ## Samples
 
-- [Stadium stage CF10 demonstration](samples/stadium-stage-cf10-demo/README.md): a parameterized stadium and full concert stage with a persistent two-source CANVAS project, 162-point four-band MACE analysis, Measurement Point/Line diagnostics, arrival checks, figures, and an acceptance report. The sample intentionally distinguishes a verified workflow from an acoustic result with two `NOT PASS` criteria.
+- [Stadium stage CF10 demonstration](samples/stadium-stage-cf10-demo/README.md): a parameterized stadium and full concert stage with a persistent two-source CANVAS project, 162-point four-band MACE analysis, Measurement Point/Line diagnostics, arrival checks, figures, an acceptance report, and reviewed [official export evidence](samples/stadium-stage-cf10-demo/official-exports/OFFICIAL_CANVAS_EXPORT_INDEX.md). The sample intentionally distinguishes a verified workflow from an acoustic result with two `NOT PASS` criteria.
 
 ## Project Layout
 

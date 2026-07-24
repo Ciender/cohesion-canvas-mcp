@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.can binary
+*.cprd binary
+*.csrc binary
+*.csrf binary
+*.png binary
