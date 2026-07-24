@@ -171,6 +171,10 @@ The suite verifies syntax, module boundaries, result contracts, direct file oper
 
 When a controlled CANVAS instance is available with at least one Cluster loaded, the smoke test also performs a real source-isolated `2 kHz`, `1/3 Octave`, dB-Z SPL call and requires `execution.verified=true` plus `cleanupMatches=true`.
 
+## Samples
+
+- [Stadium stage CF10 demonstration](samples/stadium-stage-cf10-demo/README.md): a parameterized stadium and full concert stage with a persistent two-source CANVAS project, 162-point four-band MACE analysis, Measurement Point/Line diagnostics, arrival checks, figures, and an acceptance report. The sample intentionally distinguishes a verified workflow from an acoustic result with two `NOT PASS` criteria.
+
 ## Project Layout
 
 ```text
@@ -207,7 +211,7 @@ npm run check
 npm test
 ```
 
-Do not commit licensed CANVAS files, MACE binaries, loudspeaker databases, official manuals, customer projects, CAD, screenshots, reports, credentials, or local machine paths.
+Do not commit MACE binaries, loudspeaker databases, official manuals, customer projects, private CAD, credentials, local machine paths, or unsanitized customer screenshots/reports. Synthetic repository samples may include small generated `.can`/CAD assets and reviewed evidence figures when they contain no third-party project data or licensed binary payloads.
 
 ## License And Attribution
 

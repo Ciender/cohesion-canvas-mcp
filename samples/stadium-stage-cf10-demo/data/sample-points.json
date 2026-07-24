@@ -1,0 +1,1756 @@
+{
+  "coordinateSystem": {
+    "+X": "stage to audience",
+    "+Y": "stage left when facing the audience",
+    "+Z": "up"
+  },
+  "samples": [
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -10,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": -5,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 0,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 5,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 10,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 15,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 20,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 25,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": -12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": -8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": -4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": 0,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": 4,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": 8,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Field",
+      "x": 30,
+      "y": 12,
+      "z": 1.2,
+      "surface_z": 0.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": -5,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": -5,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": -5,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": -5,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": -5,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": -5,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": -5,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": -5,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 0,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 0,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 0,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 0,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 0,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 0,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 0,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 0,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 5,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 5,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 5,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 5,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 5,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 5,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 5,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 5,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 10,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 10,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 10,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 10,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 10,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 10,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 10,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 10,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 15,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 15,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 15,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 15,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 15,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 15,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 15,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 15,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 20,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 20,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 20,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 20,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 20,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 20,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 20,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 20,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 25,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 25,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 25,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 25,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 25,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 25,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 25,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 25,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 30,
+      "y": -26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 30,
+      "y": -23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 30,
+      "y": -20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Left stand",
+      "x": 30,
+      "y": -17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 30,
+      "y": 17.0,
+      "z": 2.4,
+      "surface_z": 1.2,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 30,
+      "y": 20.0,
+      "z": 4.2,
+      "surface_z": 3.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 30,
+      "y": 23.0,
+      "z": 6.0,
+      "surface_z": 4.8,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Right stand",
+      "x": 30,
+      "y": 26.0,
+      "z": 7.8,
+      "surface_z": 6.6,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": -18.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": -12.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": -6.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": 0.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": 6.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": 12.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 32.0,
+      "y": 18.0,
+      "z": 3.3143,
+      "surface_z": 2.1143,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": -18.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": -12.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": -6.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": 0.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": 6.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": 12.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 35.0,
+      "y": 18.0,
+      "z": 5.2857,
+      "surface_z": 4.0857,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": -18.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": -12.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": -6.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": 0.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": 6.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": 12.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 38.0,
+      "y": 18.0,
+      "z": 7.2571,
+      "surface_z": 6.0571,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": -18.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": -12.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": -6.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": 0.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": 6.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": 12.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 41.0,
+      "y": 18.0,
+      "z": 9.2286,
+      "surface_z": 8.0286,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": -18.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": -12.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": -6.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": 0.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": 6.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": 12.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    },
+    {
+      "zone": "Rear stand",
+      "x": 44.0,
+      "y": 18.0,
+      "z": 11.2,
+      "surface_z": 10.0,
+      "ear_height": 1.2
+    }
+  ],
+  "measurementLines": {
+    "Longitudinal centerline": [
+      {
+        "zone": "Centerline",
+        "x": -10,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": -8,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": -6,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": -4,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": -2,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 0,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 2,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 4,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 6,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 8,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 10,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 12,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 14,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 16,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 18,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 20,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 22,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 24,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 26,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 28,
+        "y": 0.0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 30,
+        "y": 0.0,
+        "z": 2.0,
+        "surface_z": 0.8,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 32,
+        "y": 0.0,
+        "z": 3.3143,
+        "surface_z": 2.1143,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 34,
+        "y": 0.0,
+        "z": 4.6286,
+        "surface_z": 3.4286,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 36,
+        "y": 0.0,
+        "z": 5.9429,
+        "surface_z": 4.7429,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 38,
+        "y": 0.0,
+        "z": 7.2571,
+        "surface_z": 6.0571,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 40,
+        "y": 0.0,
+        "z": 8.5714,
+        "surface_z": 7.3714,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 42,
+        "y": 0.0,
+        "z": 9.8857,
+        "surface_z": 8.6857,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Centerline",
+        "x": 44,
+        "y": 0.0,
+        "z": 11.2,
+        "surface_z": 10.0,
+        "ear_height": 1.2
+      }
+    ],
+    "Cross-field line": [
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -26,
+        "z": 7.8,
+        "surface_z": 6.6,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -24,
+        "z": 6.6,
+        "surface_z": 5.4,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -22,
+        "z": 5.4,
+        "surface_z": 4.2,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -20,
+        "z": 4.2,
+        "surface_z": 3.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -18,
+        "z": 3.0,
+        "surface_z": 1.8,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -16,
+        "z": 1.8,
+        "surface_z": 0.6,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -14,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -12,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -10,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -8,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -6,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -4,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": -2,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 0,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 2,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 4,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 6,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 8,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 10,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 12,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 14,
+        "z": 1.2,
+        "surface_z": 0.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 16,
+        "z": 1.8,
+        "surface_z": 0.6,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 18,
+        "z": 3.0,
+        "surface_z": 1.8,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 20,
+        "z": 4.2,
+        "surface_z": 3.0,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 22,
+        "z": 5.4,
+        "surface_z": 4.2,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 24,
+        "z": 6.6,
+        "surface_z": 5.4,
+        "ear_height": 1.2
+      },
+      {
+        "zone": "Crossline",
+        "x": 10.0,
+        "y": 26,
+        "z": 7.8,
+        "surface_z": 6.6,
+        "ear_height": 1.2
+      }
+    ]
+  },
+  "counts": {
+    "samples": 162,
+    "centerline": 28,
+    "crossline": 27
+  }
+}

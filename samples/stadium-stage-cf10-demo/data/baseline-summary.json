@@ -1,0 +1,840 @@
+{
+  "generatedAt": "2026-07-24T15:41:13.024Z",
+  "stem": "baseline",
+  "project": "stadium-full-stage-cf10-demo.can",
+  "pointCount": 162,
+  "frequencies": [
+    "500 Hz",
+    "1 kHz",
+    "2 kHz",
+    "4 kHz"
+  ],
+  "sourceIds": {
+    "leftSolo": "HtXSR4AVrv0xg7TkRRBQM",
+    "rightSolo": "_goQzWkjNWhVIlUIxNVDH"
+  },
+  "sourceParameters": {
+    "left": {
+      "id": "HtXSR4AVrv0xg7TkRRBQM",
+      "origin": {
+        "x": -19,
+        "y": -8,
+        "z": 8
+      },
+      "orientation": [
+        0,
+        9.692729,
+        11.592175
+      ],
+      "gainDb": 0,
+      "delayMs": 0,
+      "mute": false,
+      "headroomDb": 4.956422950894634
+    },
+    "right": {
+      "id": "_goQzWkjNWhVIlUIxNVDH",
+      "origin": {
+        "x": -19,
+        "y": 8,
+        "z": 8
+      },
+      "orientation": [
+        0,
+        9.692729,
+        -11.592175
+      ],
+      "gainDb": 0,
+      "delayMs": 0,
+      "mute": false,
+      "headroomDb": 4.956422950894634
+    }
+  },
+  "scenarios": {
+    "leftSolo": {
+      "executionVerified": true,
+      "cleanupMatches": true,
+      "frequencyStats": {
+        "500 Hz": {
+          "global": {
+            "count": 162,
+            "min": 70.931,
+            "max": 86.555,
+            "mean": 76.02,
+            "median": 75.219,
+            "p10": 72.259,
+            "p90": 80.884,
+            "robustSpread": 8.624,
+            "spread": 15.624
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 73.467,
+              "max": 86.555,
+              "mean": 78.412,
+              "median": 77.985,
+              "p10": 74.394,
+              "p90": 83.592,
+              "robustSpread": 9.198,
+              "spread": 13.088
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 73.253,
+              "max": 82.394,
+              "mean": 77.011,
+              "median": 76.834,
+              "p10": 74.008,
+              "p90": 80.165,
+              "robustSpread": 6.157,
+              "spread": 9.141
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 71.753,
+              "max": 76.687,
+              "mean": 74.076,
+              "median": 73.82,
+              "p10": 72.592,
+              "p90": 75.694,
+              "robustSpread": 3.102,
+              "spread": 4.934
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 70.931,
+              "max": 74.055,
+              "mean": 72.584,
+              "median": 72.582,
+              "p10": 71.655,
+              "p90": 73.669,
+              "robustSpread": 2.015,
+              "spread": 3.124
+            }
+          }
+        },
+        "1 kHz": {
+          "global": {
+            "count": 162,
+            "min": 68.107,
+            "max": 82.745,
+            "mean": 72.825,
+            "median": 71.981,
+            "p10": 69.635,
+            "p90": 77.781,
+            "robustSpread": 8.145,
+            "spread": 14.638
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 71.362,
+              "max": 82.745,
+              "mean": 75.68,
+              "median": 75.119,
+              "p10": 72.152,
+              "p90": 80.111,
+              "robustSpread": 7.959,
+              "spread": 11.383
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 68.64,
+              "max": 76.641,
+              "mean": 71.903,
+              "median": 71.439,
+              "p10": 69.712,
+              "p90": 74.674,
+              "robustSpread": 4.961,
+              "spread": 8
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 69.018,
+              "max": 73.111,
+              "mean": 71.127,
+              "median": 71.081,
+              "p10": 69.901,
+              "p90": 72.538,
+              "robustSpread": 2.637,
+              "spread": 4.092
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 68.107,
+              "max": 71.805,
+              "mean": 70.079,
+              "median": 70.058,
+              "p10": 68.947,
+              "p90": 71.204,
+              "robustSpread": 2.257,
+              "spread": 3.698
+            }
+          }
+        },
+        "2 kHz": {
+          "global": {
+            "count": 162,
+            "min": 68.186,
+            "max": 85.912,
+            "mean": 73.808,
+            "median": 72.874,
+            "p10": 70.222,
+            "p90": 79.166,
+            "robustSpread": 8.943,
+            "spread": 17.727
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 72.242,
+              "max": 85.912,
+              "mean": 77.01,
+              "median": 76.033,
+              "p10": 73.261,
+              "p90": 81.81,
+              "robustSpread": 8.548,
+              "spread": 13.67
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 70.05,
+              "max": 78.346,
+              "mean": 73.305,
+              "median": 73.002,
+              "p10": 71.104,
+              "p90": 75.816,
+              "robustSpread": 4.712,
+              "spread": 8.296
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 68.186,
+              "max": 73.237,
+              "mean": 71.089,
+              "median": 71.129,
+              "p10": 69.692,
+              "p90": 72.823,
+              "robustSpread": 3.131,
+              "spread": 5.051
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 69.237,
+              "max": 72.868,
+              "mean": 70.992,
+              "median": 70.949,
+              "p10": 69.792,
+              "p90": 72.319,
+              "robustSpread": 2.528,
+              "spread": 3.631
+            }
+          }
+        },
+        "4 kHz": {
+          "global": {
+            "count": 162,
+            "min": 64.012,
+            "max": 79.018,
+            "mean": 70.375,
+            "median": 69.785,
+            "p10": 65.983,
+            "p90": 75.918,
+            "robustSpread": 9.935,
+            "spread": 15.006
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 68.574,
+              "max": 79.018,
+              "mean": 73.448,
+              "median": 73.216,
+              "p10": 69.579,
+              "p90": 77.72,
+              "robustSpread": 8.14,
+              "spread": 10.444
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 66.822,
+              "max": 76.36,
+              "mean": 70.642,
+              "median": 70.108,
+              "p10": 67.848,
+              "p90": 74.235,
+              "robustSpread": 6.387,
+              "spread": 9.538
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 65.496,
+              "max": 71.507,
+              "mean": 68.343,
+              "median": 68.359,
+              "p10": 66.326,
+              "p90": 70.552,
+              "robustSpread": 4.225,
+              "spread": 6.011
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 64.012,
+              "max": 68.91,
+              "mean": 66.456,
+              "median": 66.45,
+              "p10": 64.734,
+              "p90": 68.195,
+              "robustSpread": 3.46,
+              "spread": 4.898
+            }
+          }
+        }
+      }
+    },
+    "rightSolo": {
+      "executionVerified": true,
+      "cleanupMatches": true,
+      "frequencyStats": {
+        "500 Hz": {
+          "global": {
+            "count": 162,
+            "min": 71.123,
+            "max": 86.406,
+            "mean": 76.026,
+            "median": 75.255,
+            "p10": 72.368,
+            "p90": 80.807,
+            "robustSpread": 8.439,
+            "spread": 15.282
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 73.737,
+              "max": 86.406,
+              "mean": 78.514,
+              "median": 78.252,
+              "p10": 74.281,
+              "p90": 83.31,
+              "robustSpread": 9.029,
+              "spread": 12.668
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 72.358,
+              "max": 77.711,
+              "mean": 74.854,
+              "median": 74.87,
+              "p10": 73.08,
+              "p90": 76.803,
+              "robustSpread": 3.723,
+              "spread": 5.354
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 72.481,
+              "max": 81.572,
+              "mean": 76.175,
+              "median": 76.064,
+              "p10": 73.282,
+              "p90": 79.201,
+              "robustSpread": 5.92,
+              "spread": 9.091
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 71.123,
+              "max": 73.866,
+              "mean": 72.482,
+              "median": 72.481,
+              "p10": 71.544,
+              "p90": 73.504,
+              "robustSpread": 1.96,
+              "spread": 2.742
+            }
+          }
+        },
+        "1 kHz": {
+          "global": {
+            "count": 162,
+            "min": 67.771,
+            "max": 82.641,
+            "mean": 72.826,
+            "median": 71.977,
+            "p10": 69.427,
+            "p90": 77.456,
+            "robustSpread": 8.029,
+            "spread": 14.87
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 71.192,
+              "max": 82.641,
+              "mean": 75.576,
+              "median": 74.864,
+              "p10": 72.207,
+              "p90": 79.974,
+              "robustSpread": 7.766,
+              "spread": 11.449
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 67.771,
+              "max": 72.092,
+              "mean": 70.11,
+              "median": 70.047,
+              "p10": 68.864,
+              "p90": 71.712,
+              "robustSpread": 2.848,
+              "spread": 4.321
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 69.843,
+              "max": 77.386,
+              "mean": 72.972,
+              "median": 72.474,
+              "p10": 70.94,
+              "p90": 75.652,
+              "robustSpread": 4.711,
+              "spread": 7.543
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 68.487,
+              "max": 71.867,
+              "mean": 70.223,
+              "median": 70.127,
+              "p10": 69.161,
+              "p90": 71.419,
+              "robustSpread": 2.258,
+              "spread": 3.379
+            }
+          }
+        },
+        "2 kHz": {
+          "global": {
+            "count": 162,
+            "min": 68.511,
+            "max": 85.784,
+            "mean": 73.827,
+            "median": 72.776,
+            "p10": 70.249,
+            "p90": 79.41,
+            "robustSpread": 9.16,
+            "spread": 17.273
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 72.497,
+              "max": 85.784,
+              "mean": 77.092,
+              "median": 76.428,
+              "p10": 73.234,
+              "p90": 82.051,
+              "robustSpread": 8.817,
+              "spread": 13.287
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 68.511,
+              "max": 73.686,
+              "mean": 71.457,
+              "median": 71.398,
+              "p10": 69.968,
+              "p90": 73.314,
+              "robustSpread": 3.346,
+              "spread": 5.176
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 69.848,
+              "max": 77.827,
+              "mean": 72.925,
+              "median": 72.553,
+              "p10": 71.003,
+              "p90": 75.261,
+              "robustSpread": 4.259,
+              "spread": 7.979
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 69.152,
+              "max": 72.707,
+              "mean": 70.94,
+              "median": 70.833,
+              "p10": 69.816,
+              "p90": 72.126,
+              "robustSpread": 2.309,
+              "spread": 3.555
+            }
+          }
+        },
+        "4 kHz": {
+          "global": {
+            "count": 162,
+            "min": 63.994,
+            "max": 79.019,
+            "mean": 70.369,
+            "median": 69.58,
+            "p10": 65.995,
+            "p90": 75.972,
+            "robustSpread": 9.977,
+            "spread": 15.024
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 68.586,
+              "max": 79.019,
+              "mean": 73.439,
+              "median": 73.325,
+              "p10": 69.576,
+              "p90": 77.796,
+              "robustSpread": 8.22,
+              "spread": 10.433
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 65.609,
+              "max": 71.71,
+              "mean": 68.433,
+              "median": 68.354,
+              "p10": 66.419,
+              "p90": 70.59,
+              "robustSpread": 4.171,
+              "spread": 6.101
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 66.62,
+              "max": 76.226,
+              "mean": 70.573,
+              "median": 70.083,
+              "p10": 67.862,
+              "p90": 74.088,
+              "robustSpread": 6.226,
+              "spread": 9.607
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 63.994,
+              "max": 68.929,
+              "mean": 66.425,
+              "median": 66.436,
+              "p10": 64.702,
+              "p90": 68.211,
+              "robustSpread": 3.51,
+              "spread": 4.935
+            }
+          }
+        }
+      }
+    },
+    "bothActive": {
+      "executionVerified": true,
+      "cleanupMatches": true,
+      "frequencyStats": {
+        "500 Hz": {
+          "global": {
+            "count": 162,
+            "min": 74.038,
+            "max": 90.58,
+            "mean": 79.391,
+            "median": 78.824,
+            "p10": 75.378,
+            "p90": 84.527,
+            "robustSpread": 9.15,
+            "spread": 16.542
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 76.709,
+              "max": 90.58,
+              "mean": 82.097,
+              "median": 82.159,
+              "p10": 78.056,
+              "p90": 87.187,
+              "robustSpread": 9.13,
+              "spread": 13.871
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 75.839,
+              "max": 83.665,
+              "mean": 79.11,
+              "median": 79.068,
+              "p10": 76.52,
+              "p90": 81.729,
+              "robustSpread": 5.209,
+              "spread": 7.827
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 75.143,
+              "max": 82.793,
+              "mean": 78.3,
+              "median": 78.179,
+              "p10": 75.968,
+              "p90": 80.796,
+              "robustSpread": 4.828,
+              "spread": 7.65
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 74.038,
+              "max": 79.921,
+              "mean": 75.776,
+              "median": 75.417,
+              "p10": 74.41,
+              "p90": 78.107,
+              "robustSpread": 3.698,
+              "spread": 5.882
+            }
+          }
+        },
+        "1 kHz": {
+          "global": {
+            "count": 162,
+            "min": 71.312,
+            "max": 86.371,
+            "mean": 76.238,
+            "median": 75.483,
+            "p10": 72.687,
+            "p90": 81.243,
+            "robustSpread": 8.556,
+            "spread": 15.06
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 74.288,
+              "max": 86.371,
+              "mean": 79.293,
+              "median": 79.165,
+              "p10": 75.132,
+              "p90": 83.41,
+              "robustSpread": 8.277,
+              "spread": 12.083
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 71.644,
+              "max": 77.767,
+              "mean": 74.162,
+              "median": 74.075,
+              "p10": 72.35,
+              "p90": 76.166,
+              "robustSpread": 3.817,
+              "spread": 6.124
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 72.697,
+              "max": 78.575,
+              "mean": 75.2,
+              "median": 74.949,
+              "p10": 73.589,
+              "p90": 77.077,
+              "robustSpread": 3.489,
+              "spread": 5.878
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 71.312,
+              "max": 77.856,
+              "mean": 73.588,
+              "median": 73.299,
+              "p10": 72.053,
+              "p90": 75.903,
+              "robustSpread": 3.851,
+              "spread": 6.545
+            }
+          }
+        },
+        "2 kHz": {
+          "global": {
+            "count": 162,
+            "min": 72.205,
+            "max": 88.519,
+            "mean": 77.274,
+            "median": 76.246,
+            "p10": 73.422,
+            "p90": 83.402,
+            "robustSpread": 9.98,
+            "spread": 16.314
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 75.382,
+              "max": 88.519,
+              "mean": 80.814,
+              "median": 80.464,
+              "p10": 76.352,
+              "p90": 86.034,
+              "robustSpread": 9.683,
+              "spread": 13.138
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 73.012,
+              "max": 79.358,
+              "mean": 75.545,
+              "median": 75.313,
+              "p10": 73.725,
+              "p90": 77.819,
+              "robustSpread": 4.094,
+              "spread": 6.346
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 72.766,
+              "max": 78.789,
+              "mean": 75.169,
+              "median": 74.924,
+              "p10": 73.392,
+              "p90": 77.278,
+              "robustSpread": 3.887,
+              "spread": 6.023
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 72.205,
+              "max": 78.794,
+              "mean": 74.407,
+              "median": 74.107,
+              "p10": 72.82,
+              "p90": 76.638,
+              "robustSpread": 3.818,
+              "spread": 6.589
+            }
+          }
+        },
+        "4 kHz": {
+          "global": {
+            "count": 162,
+            "min": 67.014,
+            "max": 83.926,
+            "mean": 73.763,
+            "median": 73.228,
+            "p10": 69.416,
+            "p90": 79.255,
+            "robustSpread": 9.839,
+            "spread": 16.912
+          },
+          "zones": {
+            "Field": {
+              "count": 63,
+              "min": 71.71,
+              "max": 83.926,
+              "mean": 77.014,
+              "median": 77.155,
+              "p10": 72.611,
+              "p90": 80.898,
+              "robustSpread": 8.286,
+              "spread": 12.216
+            },
+            "Left stand": {
+              "count": 32,
+              "min": 69.294,
+              "max": 77.383,
+              "mean": 72.723,
+              "median": 72.298,
+              "p10": 70.108,
+              "p90": 75.699,
+              "robustSpread": 5.591,
+              "spread": 8.088
+            },
+            "Right stand": {
+              "count": 32,
+              "min": 69.104,
+              "max": 77.273,
+              "mean": 72.647,
+              "median": 72.324,
+              "p10": 69.965,
+              "p90": 75.507,
+              "robustSpread": 5.543,
+              "spread": 8.169
+            },
+            "Rear stand": {
+              "count": 35,
+              "min": 67.014,
+              "max": 74.94,
+              "mean": 69.882,
+              "median": 69.755,
+              "p10": 67.743,
+              "p90": 71.9,
+              "robustSpread": 4.158,
+              "spread": 7.926
+            }
+          }
+        }
+      }
+    }
+  },
+  "zoneFrequencyDeltas": {
+    "Field": {
+      "500 Hz": 1.283,
+      "1 kHz": -1.521,
+      "2 kHz": 0,
+      "4 kHz": -3.8
+    },
+    "Left stand": {
+      "500 Hz": 3.565,
+      "1 kHz": -1.383,
+      "2 kHz": 0,
+      "4 kHz": -2.822
+    },
+    "Right stand": {
+      "500 Hz": 3.131,
+      "1 kHz": 0.031,
+      "2 kHz": 0,
+      "4 kHz": -2.522
+    },
+    "Rear stand": {
+      "500 Hz": 1.369,
+      "1 kHz": -0.819,
+      "2 kHz": 0,
+      "4 kHz": -4.525
+    }
+  },
+  "acceptance": {
+    "activeMean2k": {
+      "value": 77.274,
+      "limits": [
+        82,
+        86
+      ],
+      "pass": false
+    },
+    "robustSpread2k": {
+      "value": 9.98,
+      "max": 10,
+      "pass": true
+    },
+    "fullSpread2k": {
+      "value": 16.314,
+      "max": 16,
+      "pass": false
+    },
+    "zoneBandMeanDelta": {
+      "value": 4.525,
+      "max": 5,
+      "pass": true
+    },
+    "sourceHeadroom": {
+      "values": [
+        4.956,
+        4.956
+      ],
+      "min": 6,
+      "pass": false
+    }
+  },
+  "overallPass": false
+}

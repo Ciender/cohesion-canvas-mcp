@@ -1,0 +1,164 @@
+{
+  "name": "Community stadium full-stage CANVAS demonstration",
+  "purpose": "Auditable direct-sound workflow demonstration; not a real venue acceptance.",
+  "dimensionsM": {
+    "stage": {
+      "x": [
+        -32,
+        -18
+      ],
+      "y": [
+        -12,
+        12
+      ],
+      "deckZ": 1.5,
+      "roofZ": 9.5
+    },
+    "fieldAudience": {
+      "x": [
+        -12,
+        30
+      ],
+      "y": [
+        -14,
+        14
+      ],
+      "z": 0
+    },
+    "sideStands": {
+      "x": [
+        -8,
+        32
+      ],
+      "innerY": 16,
+      "outerY": 28,
+      "z": [
+        0.6,
+        7.8
+      ]
+    },
+    "rearStand": {
+      "x": [
+        30,
+        44
+      ],
+      "y": [
+        -20,
+        20
+      ],
+      "z": [
+        0.8,
+        10.0
+      ]
+    }
+  },
+  "groups": {
+    "Audience_Field_Surface": {
+      "type": "Surface",
+      "vertices": 64,
+      "triangles": 98
+    },
+    "Audience_Left_Stand_Surface": {
+      "type": "Surface",
+      "vertices": 45,
+      "triangles": 64
+    },
+    "Audience_Right_Stand_Surface": {
+      "type": "Surface",
+      "vertices": 45,
+      "triangles": 64
+    },
+    "Audience_Rear_Stand_Surface": {
+      "type": "Surface",
+      "vertices": 45,
+      "triangles": 64
+    },
+    "Stage_Production_Visual": {
+      "type": "Production Element",
+      "vertices": 80,
+      "triangles": 120
+    },
+    "Stadium_Production_Visual": {
+      "type": "Production Element",
+      "vertices": 128,
+      "triangles": 192
+    }
+  },
+  "sources": [
+    {
+      "name": "STG_CF10_L_MAIN",
+      "model": "CF10",
+      "purpose": "Left main, mono program, shared audience coverage",
+      "origin": {
+        "x": -19.0,
+        "y": -8.0,
+        "z": 8.0
+      },
+      "orientation": {
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0
+      },
+      "gainDb": 0.0,
+      "delayMs": 0.0,
+      "polarity": "Normal"
+    },
+    {
+      "name": "STG_CF10_R_MAIN",
+      "model": "CF10",
+      "purpose": "Right main, mono program, shared audience coverage",
+      "origin": {
+        "x": -19.0,
+        "y": 8.0,
+        "z": 8.0
+      },
+      "orientation": {
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "roll": 0.0
+      },
+      "gainDb": 0.0,
+      "delayMs": 0.0,
+      "polarity": "Normal"
+    }
+  ],
+  "aimTarget": {
+    "x": 20.0,
+    "y": 0.0,
+    "z": 1.2
+  },
+  "orientationSelection": "A symmetric yaw/pitch grid search selected roll=0, pitch=0, yaw=0 for both sources against the declared coverage objective.",
+  "simulation": {
+    "temperatureC": 22,
+    "humidityPercent": 50,
+    "inputSpectrum": "IEC268",
+    "driveLevelDbu": -4,
+    "bandwidth": "1/3 Octave",
+    "weighting": "dB-Z",
+    "frequencies": [
+      "500 Hz",
+      "1 kHz",
+      "2 kHz",
+      "4 kHz"
+    ]
+  },
+  "acceptance": {
+    "referenceBand": "2 kHz",
+    "activeMeanDb": {
+      "min": 82,
+      "target": 84,
+      "max": 86
+    },
+    "robustSpreadP90P10DbMax": 10,
+    "fullSpreadDbMax": 16,
+    "zoneBandMeanRelativeTo2kDbMax": 5,
+    "sourceHeadroomDbMin": 6
+  },
+  "inputBasis": "-4 dBu equals about 0.489 Vrms. It is a declared IEC268 demonstration reference at unity downstream gain, not a field-verified processor calibration.",
+  "alignmentBasis": "Symmetric mono mains use 0 ms relative delay and normal polarity. Phase/arrival views are required because their coverage overlaps.",
+  "limitations": [
+    "Production Elements are visual-only and do not obstruct or reflect sound.",
+    "Results are direct-sound MACE coverage, not reverberation, STI, room mode, isolation, or structural analysis.",
+    "Acceptance thresholds are declared for this demonstration and are not a venue contract."
+  ]
+}

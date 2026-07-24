@@ -33,6 +33,11 @@ tmp/
 *.zip
 *.7z
 
+# Reviewed synthetic assets for the repository stadium sample
+!samples/stadium-stage-cf10-demo/stadium-full-stage-cf10-demo.can
+!samples/stadium-stage-cf10-demo/stadium-stage-demo.dae
+!samples/stadium-stage-cf10-demo/figures/*.png
+
 # Editor and operating-system files
 .vscode/
 .idea/
