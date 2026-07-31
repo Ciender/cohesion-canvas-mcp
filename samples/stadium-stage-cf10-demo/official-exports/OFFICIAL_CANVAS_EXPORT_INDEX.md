@@ -54,12 +54,11 @@ views, so these are explicitly named as native-window captures.
 | File | View | Status |
 | --- | --- | --- |
 | `views/23-top-view-window-capture-valid.png` | Top View | Valid; axes and Measurement geometry are visible |
-| `views/27-cross-section-window-capture-valid.png` | Cross Section | Valid; stage trim, ear-height path, and rear-stand slope |
-| `views/28-spl-distance-window-capture-valid.png` | SPL / Distance | Valid final -4 dBu curve |
-| `views/17-magnitude-distance-window-capture-valid.png` | Magnitude / Distance | Valid multi-curve response view |
-| `views/18-phase-window-capture-valid.png` | Phase | Valid phase view with wrap discontinuities |
-| `views/19-time-arrival-window-capture-valid.png` | Time Arrival | Empty CANVAS grid retained as a documented limitation, not evidence |
-| `views/20-magnitude-window-capture-valid.png` | Magnitude | Valid Measurement magnitude comparison |
+
+Additional measurement-window captures were not published because the local
+export pass did not contain clean full-screen source images from which to make
+reliable crops. The remaining Top View capture is retained because its axes and
+measurement geometry are still useful as supporting evidence.
 
 The official single-view PNGs do not contain a dB legend, frequency, drive
 level, or project settings. Read them together with this index and the parent
@@ -75,7 +74,8 @@ included synthetic `.can` project by users with their own licensed CANVAS
 installation.
 
 Temporary automation scripts, superseded -10 dBu views, the High-map timeout
-capture, and initially misnamed/repeated screenshots are also excluded.
+capture, initially misnamed/repeated screenshots, and measurement-window
+captures without a clean full-screen source are also excluded.
 
 ## Interpretation boundary
 
