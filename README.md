@@ -215,7 +215,7 @@ Do not commit MACE binaries, loudspeaker databases, official manuals, customer p
 
 ## License And Attribution
 
-The original code in this repository is released under the [MIT License](LICENSE).
+The original code in this repository is released under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
 
 This is an independent, unofficial project. It is not affiliated with, endorsed by, or supported by Cohesion Audio. CANVAS, MACE, Cohesion Audio, and related product names are trademarks or product names of their respective owners.
 

@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "description": "MCP server for controlling Cohesion Audio CANVAS through Electron CDP",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "keywords": [
     "model-context-protocol",
     "mcp",
